@@ -1,0 +1,39 @@
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  experimental: {
+    serverActions: {
+      bodySizeLimit: "10mb",
+    },
+  },
+  devIndicators: false,
+  images: {
+    domains: [
+      "https://zrfywyajdtqwwjiobeys.storage.supabase.co",
+      "https://zrfywyajdtqwwjiobeys.supabase.co",
+      "https://zdnidgdvtexnozfydcrl.supabase.co",
+    ],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "zrfywyajdtqwwjiobeys.storage.supabase.co",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "zrfywyajdtqwwjiobeys.supabase.co",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "zdnidgdvtexnozfydcrl.supabase.co",
+        port: "",
+        pathname: "/**",
+      },
+    ],
+  },
+};
+
+export default nextConfig;
